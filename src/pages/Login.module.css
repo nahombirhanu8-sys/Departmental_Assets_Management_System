@@ -1,0 +1,14 @@
+.page { min-height: 100vh; background: #f3f4f6; display:flex; align-items:center; justify-content:center; padding:1rem; }
+.card { background:#fff; border-radius:1rem; box-shadow:0 10px 30px rgba(2,6,23,0.06); width:100%; max-width:28rem; overflow:hidden; }
+.hero { background:#2563eb; padding:2rem; text-align:center; color:#fff; }
+.form { padding:1.5rem; display:block; gap:1rem; }
+.input { display:block; width:100%; padding:0.75rem 1rem; border:1px solid #d1d5db; border-radius:0.5rem; }
+.btnPrimary { width:100%; display:inline-flex; align-items:center; justify-content:center; gap:0.5rem; background:#2563eb; color:#fff; padding:0.75rem 1rem; border-radius:0.5rem; border:none; cursor:pointer; }
+.heroTitle { font-size:1.875rem; font-weight:700; color:#fff; margin-bottom:0.5rem; }
+.heroSubtitle { color:#dbeafe; }
+.formSpace { display:flex; flex-direction:column; gap:1.5rem; }
+.label { display:block; font-size:0.875rem; font-weight:500; color:#374151; margin-bottom:0.5rem; }
+.relative { position:relative; }
+.iconWrapper { position:absolute; inset-y:0; left:0; padding-left:0.75rem; display:flex; align-items:center; pointer-events:none; }
+.icon { color:#9ca3af; }
+.forgotLink { font-size:0.875rem; color:#2563eb; text-decoration:none; }

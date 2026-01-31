@@ -1,0 +1,12 @@
+/* Styles for StudentProfile (moved into folder) */
+.container { background:#fff; padding:1.5rem; border-radius:0.75rem; box-shadow:0 6px 18px rgba(2,6,23,0.06); max-width:48rem; }
+.title { font-size:1.125rem; font-weight:700; margin-bottom:1rem; }
+.stack { display:flex; flex-direction:column; gap:1rem; }
+.headerRow { display:flex; gap:1rem; align-items:center; margin-bottom:0.5rem; }
+.avatar { height:5rem; width:5rem; border-radius:9999px; background:#e5e7eb; display:flex; align-items:center; justify-content:center; font-weight:700; color:#6b7280; font-size:1.25rem; }
+.name { font-size:1rem; font-weight:600; }
+.muted { color:#6b7280; }
+.grid { display:grid; grid-template-columns: 1fr; gap:0.75rem; }
+@media (min-width: 768px) { .grid { grid-template-columns: 1fr 1fr; } }
+.label { display:block; font-size:0.875rem; color:#374151; margin-bottom:0.35rem; }
+.input { width:100%; padding:0.5rem 0.75rem; border:1px solid #d1d5db; border-radius:0.5rem; background:#f9fafb; }

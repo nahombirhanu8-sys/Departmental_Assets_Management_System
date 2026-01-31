@@ -1,0 +1,9 @@
+/* Styles for StudentAssets (moved into folder) */
+.container { background:#fff; padding:1.5rem; border-radius:0.75rem; box-shadow:0 6px 18px rgba(2,6,23,0.06); }
+.title { font-size:1.125rem; font-weight:700; margin-bottom:1rem; }
+.grid { display:grid; grid-template-columns:1fr; gap:1rem; }
+@media (min-width:768px) { .grid { grid-template-columns:repeat(2,1fr); } }
+.card { border:1px solid #e5e7eb; padding:1rem; border-radius:0.5rem; }
+.assetTitle { font-weight:700; }
+.muted { color:#6b7280; font-size:0.875rem; }
+.status { color:#16a34a; font-size:0.75rem; margin-top:0.5rem; font-weight:600; }

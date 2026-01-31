@@ -1,0 +1,9 @@
+/* Styles for StudentLogs (moved into folder) */
+.container { background:#fff; padding:1rem; border-radius:0.75rem; box-shadow:0 6px 18px rgba(2,6,23,0.04); }
+.title { font-size:1.125rem; font-weight:700; margin-bottom:0.75rem; }
+.table { width:100%; border-collapse:collapse; }
+.th { text-align:left; font-size:0.75rem; color:#6b7280; padding:0.5rem 0.75rem; text-transform:uppercase; }
+.tbody { background:#fff; }
+.td { padding:0.5rem 0.75rem; border-top:1px solid #eef2f7; }
+.badgeReturned { background:#ecfdf5; color:#065f46; padding:0.25rem 0.5rem; border-radius:9999px; font-size:0.75rem; }
+.badgePending { background:#fffbeb; color:#92400e; padding:0.25rem 0.5rem; border-radius:9999px; font-size:0.75rem; }
